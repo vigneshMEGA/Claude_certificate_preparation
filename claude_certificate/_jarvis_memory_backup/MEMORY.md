@@ -1,0 +1,5 @@
+- [Certification training progress](cert-training-progress.md) — current topic, answer keys, scores, weak areas for Claude cert training
+- [Just teach, don't ask](feedback-just-teach.md) — no option menus/clarifying questions during training; teach directly
+- [Teach in depth, not hints](feedback-teach-in-depth.md) — one topic per message, full prose explanations with worked examples; tables only as summaries
+- [File update rules](feedback-file-update-rules.md) — auto-update 8 tracking .md files after every lesson/test, report section + full content + why
+- [Conversational learning](feedback-conversational-learning.md) — user can't stand reading long .md lessons; teach via short interactive back-and-forth (Jarvis-style)
